@@ -1,0 +1,9 @@
+/* Cleaned for custom styles */
+
+@media (max-width: 768px) {
+    .partners {
+        flex-direction: column;
+    }
+
+    /* Show on mobile */
+}
